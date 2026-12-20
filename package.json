@@ -1,0 +1,9 @@
+{
+  "name": "kikosi-kazi-cive",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "22.x" },
+  "scripts": { "dev": "node scripts/dev.js", "test": "node --test \"test/*.test.js\"" },
+  "dependencies": { "pg": "^8.13.1" }
+}
